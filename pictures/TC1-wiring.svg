@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
-  <title id="title">TC1 conversion to ATmega328P, component side</title>
+  <title id="title">TC1 conversion to ATmega328P, tested on a unit marked T7</title>
   <desc id="desc">Micro USB at top, P1 on left, Y1 on right. Connect P1 pins 1 to 5 and 2 to 4. Connect U1 pins 3 to 5. Bridge R23 after checking it connects U1 pins 4 and 6. Keep EN open. Pick up SCK, MISO and MOSI at the MCU ends of R6, R5 and R4.</desc>
   <style>
     text {font-family: "DejaVu Sans", sans-serif; font-size: 19px; fill: #142d41}
@@ -21,6 +21,7 @@
   <rect width="1200" height="920" fill="#fff"/>
   <rect width="1200" height="100" fill="#132f45"/>
   <text x="34" y="43" class="title white">TC1   /   ATmega328P conversion</text>
+  <text x="1165" y="41" text-anchor="end" class="white bold">Test unit marked T7</text>
   <text x="35" y="78" class="white">View from the MCU side   •   Micro USB at the top   •   Battery and cables disconnected</text>
   <rect x="24" y="126" width="712" height="670" rx="18" fill="#eff6f8" stroke="#b3c9d1"/>
   <rect x="325" y="113" width="150" height="42" rx="4" fill="#d2e0e6" stroke="#8da8b7"/>
@@ -150,5 +151,5 @@
   <text x="766" y="775" class="small sub">Component positions are schematic.</text>
   <rect x="24" y="816" width="1152" height="81" rx="10" fill="#fff0d6"/>
   <text x="48" y="850" class="bold">Keep EN open. Grounding it after the R23 bridge shorts the +5 V rail.</text>
-  <text x="48" y="878">Check the board layout before fitting links. The original LGT8F328P must be removed first.</text>
+  <text x="48" y="878">Remove the original MCU and verify pad connections before fitting any links.</text>
 </svg>

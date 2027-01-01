@@ -2,6 +2,8 @@
 
 Build Markus Reschke’s ComponentTester firmware for a TC1 clone converted from an LGT8F328P to an **ATmega328P in TQFP-32**, with a 16 MHz crystal and a 128 × 160 ST7735 display. The latest version tested here is **1.57m (July 2026)**.
 
+The tester used to verify 1.57m has **T7** printed on its case. Its blue board matches the TC1 photos around U1, P1, Y1 and R1–R6. The PCB revision is unknown. Verify the pad connections before converting another unit, even if it carries the same label.
+
 **[Conversion wiring and continuity checks](Wiring.md)** · [ISP-6 and ISP-10](Wiring.md#wire-an-isp-header) · [Photos](#pictures)
 
 ![TC1 board orientation and four jumper connections](pictures/TC1-wiring.svg)
@@ -49,7 +51,7 @@ Disconnect the programmer and ribbon cable before reconnecting the battery.
 2. At **Remove Short Circuit!**, remove the link and close the empty socket. Wait for the adjustment values.
 3. After successful adjustment, select **Save → #1**. A normal power-up loads profile #1. Restart and check **Show Values**.
 
-On one converted board, 1.57m completed calibration and measured a discharged 1000 µF capacitor on all three pairs. This version already uses the upstream 400 mV threshold in `DischargeProbes()`. Always discharge capacitors externally and verify their voltage before inserting them.
+On the converted unit marked T7, 1.57m completed calibration and measured a discharged 1000 µF capacitor on all three pairs. This version already uses the upstream 400 mV threshold in `DischargeProbes()`. Always discharge capacitors externally and verify their voltage before inserting them.
 
 [Firmware archives](https://github.com/kubi48/TransistorTester-source/tree/master/Markus) · [Documentation](https://github.com/kubi48/TransistorTester-documentation) · [Older versions](https://github.com/kubi48/TransistorTester-old-versions)
 

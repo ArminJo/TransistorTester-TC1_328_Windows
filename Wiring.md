@@ -2,13 +2,15 @@
 
 [Build and calibration](README.md#build-the-firmware) · [Board photo](pictures/Circuit.jpg) · [ATmega328P pinout, TQFP-32](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061B.pdf#page=12)
 
-This guide covers a blue TC1 board with a 16 MHz crystal and a five-pad P1. TC1 clones vary. **Unplug the battery, micro USB and programmer before soldering or checking continuity.** Empty the test socket and the K/A terminals. Remove the original LGT8F328P before fitting any links.
+The four links below were tested on a unit marked **T7**. Its blue PCB has a 16 MHz crystal and a five-pad P1 in the positions shown in the TC1 photos. Check each connection on your board before fitting the links.
+
+**Unplug the battery, micro USB and programmer before soldering or checking continuity.** Empty the test socket and the K/A terminals. Remove the original MCU before fitting any links.
 
 ## Identify the pads
 
 Look at the MCU side with the micro USB connector at the top. Rotate the [original photo](pictures/Circuit.jpg) 90 degrees counterclockwise to match the drawing. The numbers on U1 refer to the ATmega328P. U1.3 means lead 3 on U1. P1.3 means the middle pad of P1.
 
-![Four links, ATmega328P pin numbers and resistor pads on a TC1 board](pictures/TC1-wiring.svg)
+![Four links, ATmega328P pin numbers and resistor pads on the board tested in a T7 case](pictures/TC1-wiring.svg)
 
 With the old MCU removed, measure from the **square** P1 pad downwards. Confirm every connection before following the drawing.
 
@@ -37,7 +39,7 @@ P1 supplies only three of the six ISP signals. Take the other three from the end
 
 ![Six-pin and ten-pin ISP headers seen from the mating side, with the six solder points](pictures/TC1-ISP.svg)
 
-| Signal | ISP-6 | ISP-10 | TC1 solder point | Check at U1 |
+| Signal | ISP-6 | ISP-10 | Board solder point | Check at U1 |
 | --- | ---: | ---: | --- | --- |
 | MOSI | 4 | 1 | R4, MCU side | 15 (PB3) |
 | MISO | 1 | 9 | R5, MCU side | 16 (PB4) |

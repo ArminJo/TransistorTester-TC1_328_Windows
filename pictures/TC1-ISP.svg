@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
-  <title id="title">TC1 ISP header pinouts and solder points</title>
+  <title id="title">TC1 ISP header pinouts and solder points for the board tested in a T7 case</title>
   <desc id="desc">View into the pins on the tester. Connect the six signals by name. Trace each pad to its ATmega328P lead before connecting a programmer.</desc>
   <style>
     text {font-family: "DejaVu Sans", sans-serif; font-size: 19px; fill: #142d41}
