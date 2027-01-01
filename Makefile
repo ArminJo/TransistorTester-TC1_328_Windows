@@ -148,7 +148,7 @@ LDFLAGS = -mmcu=${MCU} -Wl,-Map=${NAME}.map
 ifeq (${OPTIMIZE_VECTORS},yes)
   LDFLAGS += -nostartfiles
 endif
-#LDFLAGS += -Wl,-relax
+LDFLAGS += -Wl,--relax
 
 # hex file flags
 HEX_FLASH_FLAGS = -R .eeprom -R .fuse -R .lock -R .signature
@@ -159,7 +159,7 @@ HEX_EEPROM_FLAGS += --change-section-lma .eeprom=0 --no-change-warnings
 # header files
 HEADERS = config.h config_328.h config_644.h config_1280.h
 HEADERS += colors.h common.h functions.h variables.h $(wildcard var_*.h)
-HEADERS += OneWire.h ADS7843.h
+HEADERS += OneWire.h $(wildcard ADS7843.h)
 HEADERS += HD44780.h ILI9163.h ILI9341.h ILI9481.h ILI9486.h ILI9488.h
 HEADERS += PCD8544.h PCF8814.h SH1106.h SSD1306.h
 HEADERS += ST7036.h ST7565R.h ST7735.h ST7920.h STE2007.h
@@ -170,6 +170,7 @@ OBJECTS_C += resistor.o cap.o semi.o inductor.o
 OBJECTS_C += tools_misc.o tools_signal.o tools_counter.o tools_LC_Meter.o
 OBJECTS_C += SPI.o I2C.o serial.o commands.o OneWire.o
 OBJECTS_C += IR_RX.o IR_TX.o DHTxx.o ADS7843.o MAX6675.o MAX31855.o BH1750.o
+OBJECTS_C += $(patsubst %.c,%.o,$(wildcard INA226.c))
 OBJECTS_C += HD44780.o ILI9163.o ILI9341.o ILI9481.o ILI9486.o ILI9488.o
 OBJECTS_C += PCD8544.o PCF8814.o SH1106.o SSD1306.o
 OBJECTS_C += ST7036.o ST7565R.o ST7735.o Semi_ST7735.o ST7920.o
@@ -203,7 +204,7 @@ $(NAME): ${OBJECTS}
 
 # create hex file of EEPROM data
 %.eep: ${NAME}
-	-avr-objcopy ${HEX_EEPROM_FLAGS} -O ihex $< $@ || exit 0
+	avr-objcopy ${HEX_EEPROM_FLAGS} -O ihex $< $@
 
 # create dump of firmware
 %.lss: ${NAME}
@@ -212,8 +213,7 @@ $(NAME): ${OBJECTS}
 # output firmware size and other info
 size: ${NAME}
 	@echo
-	@avr-size -C --mcu=${MCU} $<
-#	@avr-objdump -Pmem-usage $<
+	@avr-size -C --mcu=${MCU} $< || avr-objdump -Pmem-usage $<
 
 
 #
