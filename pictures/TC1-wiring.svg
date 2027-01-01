@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">TC1 conversion to ATmega328P, tested on a unit marked T7</title>
+  <desc id="desc">Micro USB at top, P1 on left, Y1 on right. Connect P1 pins 1 to 5 and 2 to 4. Connect U1 pins 3 to 5. Bridge R23 after checking it connects U1 pins 4 and 6. Keep EN open. Pick up SCK, MISO and MOSI at the MCU ends of R6, R5 and R4.</desc>
+  <style>
+    text {font-family: "DejaVu Sans", sans-serif; font-size: 19px; fill: #142d41}
+    .bold {font-weight: bold}
+    .title {font-size: 31px; font-weight: bold}
+    .small {font-size: 16px}
+    .pin {font-size: 17px; font-weight: bold; text-anchor: middle; fill: white}
+    .white {fill: white}
+    .red {fill: #b42436}
+    .gnd {fill: #263d55}
+    .clk {fill: #975008}
+    .out {fill: #1857ae}
+    .in {fill: #00725b}
+    .rst {fill: #7d388e}
+    .lead {fill: none; stroke-width: 6; stroke-linejoin: round; stroke-linecap: round}
+    .sub {fill: #466073}
+    .line {stroke: #c3d4dd; stroke-width: 2}
+  </style>
+  <rect width="1200" height="920" fill="#fff"/>
+  <rect width="1200" height="100" fill="#132f45"/>
+  <text x="34" y="43" class="title white">TC1   /   ATmega328P conversion</text>
+  <text x="1165" y="41" text-anchor="end" class="white bold">Test unit marked T7</text>
+  <text x="35" y="78" class="white">View from the MCU side   •   Micro USB at the top   •   Battery and cables disconnected</text>
+  <rect x="24" y="126" width="712" height="670" rx="18" fill="#eff6f8" stroke="#b3c9d1"/>
+  <rect x="325" y="113" width="150" height="42" rx="4" fill="#d2e0e6" stroke="#8da8b7"/>
+  <text x="400" y="141" text-anchor="middle" class="bold">Micro USB</text>
+  <text x="54" y="188" class="bold">ISP pads</text>
+  <text x="54" y="218" class="small sub">Use the ends</text>
+  <text x="54" y="239" class="small sub">facing U1.</text>
+  <g transform="translate(247 197)" text-anchor="middle" class="bold">
+    <text y="-8" class="clk">R6</text><text x="58" y="-8" class="out">R5</text><text x="116" y="-8" class="in">R4</text>
+    <text x="174" y="-8">R3</text><text x="232" y="-8">R2</text><text x="290" y="-8">R1</text>
+    <path d="M0 5v59 M58 5v59 M116 5v59 M174 5v59 M232 5v59 M290 5v59" stroke="#afc3cd" stroke-width="32"/>
+    <path d="M0 18v28 M58 18v28 M116 18v28 M174 18v28 M232 18v28 M290 18v28" stroke="#344b5c" stroke-width="32"/>
+    <circle cy="59" r="8" class="clk"/><circle cx="58" cy="59" r="8" class="out"/><circle cx="116" cy="59" r="8" class="in"/>
+  </g>
+  <!-- Coloured dots identify the MCU-side pads. The board already has these traces. -->
+  <g text-anchor="middle" class="bold">
+    <text x="231" y="295" class="clk">SCK</text>
+    <text x="305" y="295" class="out">MISO</text>
+    <text x="386" y="295" class="in">MOSI</text>
+  </g>
+  <text x="54" y="342" class="bold">P1</text>
+  <text x="54" y="367" class="sub small">Square pad first</text>
+  <path class="lead" stroke="#b42436" d="M130 410H48V666H130"/>
+  <path class="lead" stroke="#263d55" d="M130 474H87V602H130"/>
+  <rect x="110" y="390" width="40" height="40" rx="3" class="red"/>
+  <circle cx="130" cy="474" r="20" class="gnd"/>
+  <circle cx="130" cy="538" r="20" class="rst"/>
+  <circle cx="130" cy="602" r="20" class="gnd"/>
+  <circle cx="130" cy="666" r="20" class="red"/>
+  <g class="bold">
+    <text class="pin" x="130" y="416">1</text><text x="161" y="417" class="red">AVCC</text>
+    <text class="pin" x="130" y="480">2</text><text x="161" y="481" class="gnd">GND</text>
+    <text class="pin" x="130" y="544">3</text><text x="161" y="545" class="rst">RESET</text>
+    <text class="pin" x="130" y="608">4</text><text x="161" y="609" class="gnd">GND</text>
+    <text class="pin" x="130" y="672">5</text><text x="161" y="673" class="red">+5 V</text>
+  </g>
+  <text x="50" y="733" class="red bold">1 ↔ 5</text><text x="141" y="733" class="gnd bold">2 ↔ 4</text>
+  <text x="50" y="762" class="small sub">Leave pin 3 separate.</text>
+  <!-- TQFP-32, pin 1 lower right, numbered counterclockwise. -->
+  <g fill="#577182">
+    <rect x="301" y="350" width="320" height="320"/>
+    <rect x="260" y="349" width="402" height="319"/>
+    <rect x="302" y="309" width="318" height="402"/>
+  </g>
+  <path stroke="#eff6f8" stroke-width="3" d="M340 309V711 M380 309V711 M420 309V711 M460 309V711 M500 309V711 M540 309V711 M580 309V711 M260 389H662 M260 429H662 M260 469H662 M260 509H662 M260 549H662 M260 589H662 M260 629H662"/>
+  <rect x="302" y="309" width="37" height="38" class="out"/><rect x="342" y="309" width="37" height="38" class="in"/>
+  <rect x="260" y="349" width="39" height="38" class="clk"/><rect x="260" y="391" width="39" height="36" class="red"/>
+  <rect x="260" y="511" width="39" height="36" class="gnd"/><rect x="462" y="672" width="36" height="39" class="rst"/>
+  <rect x="623" y="431" width="39" height="36" class="red"/><rect x="623" y="471" width="39" height="36" class="gnd"/>
+  <rect x="623" y="511" width="39" height="36" class="red"/><rect x="623" y="551" width="39" height="36" class="gnd"/>
+  <rect x="300" y="348" width="322" height="322" rx="9" fill="#142e43"/>
+  <g class="pin">
+    <text class="pin" x="320" y="334">16</text>
+    <text class="pin" x="360" y="334">15</text>
+    <text class="pin" x="400" y="334">14</text>
+    <text class="pin" x="440" y="334">13</text>
+    <text class="pin" x="480" y="334">12</text>
+    <text class="pin" x="520" y="334">11</text>
+    <text class="pin" x="560" y="334">10</text>
+    <text class="pin" x="600" y="334">9</text>
+    <text class="pin" x="280" y="375">17</text>
+    <text class="pin" x="280" y="415">18</text>
+    <text class="pin" x="280" y="455">19</text>
+    <text class="pin" x="280" y="495">20</text>
+    <text class="pin" x="280" y="535">21</text>
+    <text class="pin" x="280" y="575">22</text>
+    <text class="pin" x="280" y="615">23</text>
+    <text class="pin" x="280" y="655">24</text>
+    <text class="pin" x="642" y="375">8</text>
+    <text class="pin" x="642" y="415">7</text>
+    <text class="pin" x="642" y="455">6</text>
+    <text class="pin" x="642" y="495">5</text>
+    <text class="pin" x="642" y="535">4</text>
+    <text class="pin" x="642" y="575">3</text>
+    <text class="pin" x="642" y="615">2</text>
+    <text class="pin" x="642" y="655">1</text>
+    <text class="pin" x="320" y="698">25</text>
+    <text class="pin" x="360" y="698">26</text>
+    <text class="pin" x="400" y="698">27</text>
+    <text class="pin" x="440" y="698">28</text>
+    <text class="pin" x="480" y="698">29</text>
+    <text class="pin" x="520" y="698">30</text>
+    <text class="pin" x="560" y="698">31</text>
+    <text class="pin" x="600" y="698">32</text>
+  </g>
+  <g class="bold">
+    <text x="314" y="377" class="white">SCK</text>
+    <text x="314" y="417" class="white">AVCC</text>
+    <text x="314" y="536" class="white">GND</text>
+    <text x="462" y="460" text-anchor="middle" class="white">U1</text>
+    <text x="462" y="490" text-anchor="middle" class="white">ATmega328P</text>
+    <text x="608" y="455" text-anchor="end" class="white">VCC</text>
+    <text x="608" y="495" text-anchor="end" class="white">GND</text>
+    <text x="608" y="535" text-anchor="end" class="white">VCC</text>
+    <text x="608" y="575" text-anchor="end" class="white">GND</text>
+    <text x="480" y="655" text-anchor="middle" class="white small">RESET</text>
+  </g>
+  <circle cx="600" cy="648" r="10" fill="#ffd65d"/>
+  <path class="lead" stroke="#263d55" d="M661 489H688V569H661"/>
+  <text x="697" y="593" text-anchor="middle" class="small bold">3–5</text>
+  <rect x="675" y="320" width="44" height="134" rx="22" fill="#c6d6de" stroke="#8ba1ac"/>
+  <text x="697" y="393" text-anchor="middle" class="bold">Y1</text>
+  <circle cx="653" cy="699" r="10" fill="none" stroke="#8fa5af" stroke-width="3"/>
+  <text x="680" y="705" class="small bold">EN</text>
+  <rect x="614" y="732" width="83" height="34" rx="3" fill="#b9c9d4"/>
+  <rect x="634" y="732" width="43" height="34" fill="#4a6374"/>
+  <path d="M623 748H687" class="lead" stroke="#b42436"/>
+  <text x="602" y="756" text-anchor="end" class="red bold">R23</text>
+  <text x="766" y="157" class="bold">1   Locate pin 1</text>
+  <text x="766" y="192">Match the dot at the lower right.</text>
+  <text x="766" y="221">Pins 7 and 8 go to crystal Y1.</text>
+  <path class="line" d="M766 246H1174"/>
+  <text x="766" y="281" class="bold">2   Add four links</text>
+  <text x="766" y="319" class="bold red">P1.1 ↔ P1.5</text><text x="932" y="319">AVCC to +5 V</text>
+  <text x="766" y="355" class="bold gnd">P1.2 ↔ P1.4</text><text x="932" y="355">U1.21 to GND</text>
+  <text x="766" y="391" class="bold gnd">U1.3 ↔ U1.5</text><text x="932" y="391">Insulated wire</text>
+  <text x="766" y="427" class="bold red">Across R23</text><text x="932" y="427">U1.4 to U1.6</text>
+  <text x="766" y="466" class="small sub">Check both R23 pads first. A wire from U1.4</text>
+  <text x="766" y="490" class="small sub">to U1.6 is an alternative to bridging R23.</text>
+  <path class="line" d="M766 515H1174"/>
+  <text x="766" y="552" class="bold">3   Check continuity at U1</text>
+  <text x="766" y="593" class="bold red">+5 V</text><text x="893" y="593">4, 6, 18</text>
+  <text x="766" y="628" class="bold gnd">GND</text><text x="893" y="628">3, 5, 21</text>
+  <text x="766" y="663" class="bold rst">RESET</text><text x="893" y="663">29 to P1.3</text>
+  <text x="766" y="704">Check for shorts between rails</text>
+  <text x="766" y="732">and between adjacent leads.</text>
+  <text x="766" y="775" class="small sub">Component positions are schematic.</text>
+  <rect x="24" y="816" width="1152" height="81" rx="10" fill="#fff0d6"/>
+  <text x="48" y="850" class="bold">Keep EN open. Grounding it after the R23 bridge shorts the +5 V rail.</text>
+  <text x="48" y="878">Remove the original MCU and verify pad connections before fitting any links.</text>
+</svg>

@@ -729,7 +729,7 @@
  *  - uncomment to enable
  */
 
-//#define SW_C_VLOSS
+#define SW_C_VLOSS
 
 
 /*
@@ -1590,14 +1590,12 @@
 #ifdef BUILD_TARGET_TC1
 /* ************************************************************************
  * For TC1 with ST7735 LCD and 328P
- * Size with Arduino 7.3.0-atmel3.6.1-arduino7 gcc compiler
- * Program:   32278 bytes (98.5% Full)
- * Data:        242 bytes (11.8% Full)
- * EEPROM:      746 bytes (72.9% Full)
  * ************************************************************************ */
 #if F_CPU != 16000000UL
 #error Wrong CPU frequency for TC1. Line 32 in Makefile must be "FREQ = 16"
 #endif
+#define SW_SELFTEST             /* selectable since 1.53m */
+#define SW_C_BE                 /* base-emitter capacitance since 1.54m */
 #define UI_AUTOHOLD
 #define POWER_OFF_TIMEOUT     30 // required ???
 #define UI_PINOUT_ALT
