@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+  <title id="title">TC1 ISP header pinouts and solder points</title>
+  <desc id="desc">View into the pins on the tester. Connect the six signals by name. Trace each pad to its ATmega328P lead before connecting a programmer.</desc>
+  <style>
+    text {font-family: "DejaVu Sans", sans-serif; font-size: 19px; fill: #142d41}
+    .head {font-size: 24px; font-weight: bold}
+    .pin {font-size: 17px; font-weight: bold; text-anchor: middle; fill: white}
+    .small {font-size: 17px; fill: #466073}
+  </style>
+  <rect width="1200" height="510" fill="white"/>
+  <rect width="1200" height="68" fill="#132f45"/>
+  <text x="30" y="43" style="fill:white" class="head">AVR ISP   /   Look into the pins on the tester, with pin 1 at the upper left</text>
+  <path d="M354 96V423 M713 96V423" stroke="#bccfd9" stroke-width="2"/>
+  <text x="176" y="119" text-anchor="middle" class="head">ISP-6   /   2 × 3</text>
+  <rect x="121" y="145" width="110" height="162" rx="7" fill="#e2ecf2"/>
+  <rect x="130" y="154" width="40" height="40" rx="2" fill="#1857ae"/>
+  <text x="150" y="180" class="pin">1</text>
+  <text x="105" y="181" text-anchor="end" style="font-weight:bold;fill:#1857ae">MISO</text>
+  <rect x="182" y="154" width="40" height="40" rx="20" fill="#b42436"/>
+  <text x="202" y="180" class="pin">2</text>
+  <text x="247" y="181" text-anchor="start" style="font-weight:bold;fill:#b42436">+5 V</text>
+  <rect x="130" y="206" width="40" height="40" rx="20" fill="#975008"/>
+  <text x="150" y="232" class="pin">3</text>
+  <text x="105" y="233" text-anchor="end" style="font-weight:bold;fill:#975008">SCK</text>
+  <rect x="182" y="206" width="40" height="40" rx="20" fill="#00725b"/>
+  <text x="202" y="232" class="pin">4</text>
+  <text x="247" y="233" text-anchor="start" style="font-weight:bold;fill:#00725b">MOSI</text>
+  <rect x="130" y="258" width="40" height="40" rx="20" fill="#7d388e"/>
+  <text x="150" y="284" class="pin">5</text>
+  <text x="105" y="285" text-anchor="end" style="font-weight:bold;fill:#7d388e">RESET</text>
+  <rect x="182" y="258" width="40" height="40" rx="20" fill="#263d55"/>
+  <text x="202" y="284" class="pin">6</text>
+  <text x="247" y="285" text-anchor="start" style="font-weight:bold;fill:#263d55">GND</text>
+  <text x="534" y="119" text-anchor="middle" class="head">ISP-10   /   2 × 5</text>
+  <rect x="479" y="145" width="110" height="266" rx="7" fill="#e2ecf2"/>
+  <rect x="488" y="154" width="40" height="40" rx="2" fill="#00725b"/>
+  <text x="508" y="180" class="pin">1</text>
+  <text x="463" y="181" text-anchor="end" style="font-weight:bold;fill:#00725b">MOSI</text>
+  <rect x="540" y="154" width="40" height="40" rx="20" fill="#b42436"/>
+  <text x="560" y="180" class="pin">2</text>
+  <text x="605" y="181" text-anchor="start" style="font-weight:bold;fill:#b42436">+5 V</text>
+  <rect x="488" y="206" width="40" height="40" rx="20" fill="#778997"/>
+  <text x="508" y="232" class="pin">3</text>
+  <text x="463" y="233" text-anchor="end" style="font-weight:bold;fill:#778997">—</text>
+  <rect x="540" y="206" width="40" height="40" rx="20" fill="#778997"/>
+  <text x="560" y="232" class="pin">4</text>
+  <text x="605" y="233" text-anchor="start" style="font-weight:bold;fill:#778997">—</text>
+  <rect x="488" y="258" width="40" height="40" rx="20" fill="#7d388e"/>
+  <text x="508" y="284" class="pin">5</text>
+  <text x="463" y="285" text-anchor="end" style="font-weight:bold;fill:#7d388e">RESET</text>
+  <rect x="540" y="258" width="40" height="40" rx="20" fill="#778997"/>
+  <text x="560" y="284" class="pin">6</text>
+  <text x="605" y="285" text-anchor="start" style="font-weight:bold;fill:#778997">—</text>
+  <rect x="488" y="310" width="40" height="40" rx="20" fill="#975008"/>
+  <text x="508" y="336" class="pin">7</text>
+  <text x="463" y="337" text-anchor="end" style="font-weight:bold;fill:#975008">SCK</text>
+  <rect x="540" y="310" width="40" height="40" rx="20" fill="#778997"/>
+  <text x="560" y="336" class="pin">8</text>
+  <text x="605" y="337" text-anchor="start" style="font-weight:bold;fill:#778997">—</text>
+  <rect x="488" y="362" width="40" height="40" rx="20" fill="#1857ae"/>
+  <text x="508" y="388" class="pin">9</text>
+  <text x="463" y="389" text-anchor="end" style="font-weight:bold;fill:#1857ae">MISO</text>
+  <rect x="540" y="362" width="40" height="40" rx="20" fill="#263d55"/>
+  <text x="560" y="388" class="pin">10</text>
+  <text x="605" y="389" text-anchor="start" style="font-weight:bold;fill:#263d55">GND</text>
+  <text x="176" y="346" text-anchor="middle" class="small">Pin 1 is square here.</text>
+  <text x="176" y="374" text-anchor="middle" class="small">Mirror left and right when</text>
+  <text x="176" y="398" text-anchor="middle" class="small">viewing the solder side.</text>
+  <text x="740" y="119" class="head">Signal</text><text x="884" y="119" class="head">Pad</text><text x="1015" y="119" class="head">U1 pin</text>
+  <path d="M740 138H1170" stroke="#c3d4dd"/>
+  <text x="740" y="168" style="font-weight:bold;fill:#00725b">MOSI</text>
+  <text x="884" y="168">R4</text><text x="1015" y="168">15  /  PB3</text>
+  <path d="M740 184H1170" stroke="#c3d4dd"/>
+  <text x="740" y="214" style="font-weight:bold;fill:#1857ae">MISO</text>
+  <text x="884" y="214">R5</text><text x="1015" y="214">16  /  PB4</text>
+  <path d="M740 230H1170" stroke="#c3d4dd"/>
+  <text x="740" y="260" style="font-weight:bold;fill:#975008">SCK</text>
+  <text x="884" y="260">R6</text><text x="1015" y="260">17  /  PB5</text>
+  <path d="M740 276H1170" stroke="#c3d4dd"/>
+  <text x="740" y="306" style="font-weight:bold;fill:#7d388e">RESET</text>
+  <text x="884" y="306">P1.3</text><text x="1015" y="306">29  /  PC6</text>
+  <path d="M740 322H1170" stroke="#c3d4dd"/>
+  <text x="740" y="352" style="font-weight:bold;fill:#b42436">+5 V</text>
+  <text x="884" y="352">P1.5</text><text x="1015" y="352">4, 6, 18</text>
+  <path d="M740 368H1170" stroke="#c3d4dd"/>
+  <text x="740" y="398" style="font-weight:bold;fill:#263d55">GND</text>
+  <text x="884" y="398">P1.4</text><text x="1015" y="398">3, 5, 21</text>
+  <rect x="22" y="441" width="1156" height="52" rx="8" fill="#eff6f8"/>
+  <text x="45" y="474">Use the MCU ends of R4–R6. Dashes mark unused wires on this adapter. Confirm pin 10 is ground.</text>
+</svg>
